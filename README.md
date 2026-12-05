@@ -396,23 +396,6 @@ The FAISS index and BM25 index are created in memory when the application starts
 
 ---
 
-## 12. Future Improvements
-
-- Persistent FAISS indexing to avoid rebuilding embeddings.
-- OCR integration for scanned PDFs.
-- Better table extraction and structured table retrieval.
-- Multi-PDF document support.
-- Metadata filtering by chapter and section.
-- Query expansion for improved retrieval.
-- Retrieval evaluation using Precision@K, Recall@K and MRR.
-- Configurable reranking thresholds.
-- FastAPI integration for REST API access.
-- Streamlit or React-based user interface.
-- Source sentence highlighting in PDF documents.
-- Support for downloadable answers with citations.
-
----
-
 ## 13. Conclusion
 
 This project demonstrates an Extractive RAG architecture combining dense search, sparse search, hybrid retrieval, cross-encoder reranking and structured LLM sentence selection.
